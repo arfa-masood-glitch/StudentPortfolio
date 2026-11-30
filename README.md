@@ -1,3 +1,3 @@
-Student Name: Arfa Masood
-Registration Number: 24-SE-23
+Student Name: Syeda maryam fatima
+Registration Number: 24-SE-09
 Department: Software Engineering
