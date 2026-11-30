@@ -1,3 +1,3 @@
-Student Name: Syeda maryam fatima
-Registration Number: 24-SE-09
+Student Name: Eman anwar
+Registration Number: 24-SE-17
 Department: Software Engineering
