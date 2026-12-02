@@ -1,3 +1,3 @@
-Student Name: Eman anwar
-Registration Number: 24-SE-17
+Student Name: Ayesha Meerab
+Registration Number: 24-SE-94
 Department: Software Engineering
